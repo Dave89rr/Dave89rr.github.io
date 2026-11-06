@@ -6,7 +6,7 @@
     <title>David Rivera · Full-stack developer, front-end focus · Atlanta</title>
     <meta
       name="description"
-      content="David Rivera is a full-stack developer in Atlanta, strongest on the front end. Live work: a bilingual rental site with live Buildium listings, GamersAtlas, and a real-time D&amp;D combat tracker."
+      content="David Rivera is a full-stack developer in Atlanta, strongest on the front end. Live work: a bilingual rental site with live Buildium listings, a three-store shop site with live stock, GamersAtlas, and a real-time D&amp;D combat tracker."
     />
     <meta name="author" content="David Rivera" />
     <link rel="canonical" href="https://davidrivera.me/" />
@@ -16,7 +16,7 @@
     <meta property="og:title" content="David Rivera · Full-stack developer, front-end focus · Atlanta" />
     <meta
       property="og:description"
-      content="Full-stack developer in Atlanta, strongest on the front end. Live work: a bilingual rental site with live Buildium listings, GamersAtlas, and a real-time D&amp;D combat tracker."
+      content="Full-stack developer in Atlanta, strongest on the front end. Live work: a bilingual rental site with live Buildium listings, a three-store shop site with live stock, GamersAtlas, and a real-time D&amp;D combat tracker."
     />
     <meta
       property="og:image"
@@ -52,7 +52,7 @@
       <aside class="map" aria-label="Route map">
         <div class="map-top"><h2>Route map</h2><p>Atlanta ∙ 2017 to now</p></div>
         <svg viewBox="0 0 520 840" preserveAspectRatio="xMinYMid meet" role="img" aria-labelledby="map-t">
-          <title id="map-t">Four lines: Interfaces I1 to I3, Automation A1 to A2, Earlier builds E1 to E4, Career C1 to C3</title>
+          <title id="map-t">Four lines: Interfaces I1 to I4, Automation A1 to A2, Earlier builds E1 to E4, Career C1 to C3</title>
           <path class="ln" stroke="var(--gold)" d="M80 30 V255" />
           <path class="ln" stroke="var(--blue)" d="M80 255 L120 295 V390" />
           <path class="ln" stroke="var(--green)" d="M120 390 L160 430 V620" />
@@ -96,11 +96,11 @@
         <!-- I1 -->
         <section class="station" id="i1" data-stop="i1" style="--line: var(--gold)" aria-labelledby="i1-h">
           <div class="sign rise"><span class="bullet b-i">I1</span><h2 id="i1-h">River Nest Properties</h2><a class="visit" href="https://rivernestproperties.com" target="_blank" rel="noopener">Visit site ↗</a></div>
-          <p class="meta rise" style="--i: 1"><b>Live</b><span>2026</span><span>English and Spanish</span><span>Sister company of my employer</span><span>Sole developer</span></p>
+          <p class="meta rise" style="--i: 1"><b>Live</b><span>2026</span><span>Bilingual</span><span>Built in my current role</span><span>Designed and built solo</span></p>
           <a class="shot rise" style="--i: 2" href="https://rivernestproperties.com" target="_blank" rel="noopener"><img src="assets/img/rivernest.jpg" width="1920" height="1200" loading="lazy" decoding="async" alt="River Nest Properties open homes: three listing cards with photos, monthly rent, unit address, and Book a showing buttons" /></a>
           <div class="body rise" style="--i: 3">
             <div>
-              <p>Listings and photos sync from Buildium, the company's property-management system, which saves about 40–60 minutes of manual work per listing. The old site's inquiry form didn't send anywhere. Now each inquiry reaches the team inbox and opens a lead in Basecamp.</p>
+              <p>Listings and photos sync from Buildium, the company's property-management system. That saves about 40–60 minutes of manual work per listing. The old site's inquiry form didn't send anywhere. Now each inquiry reaches the team inbox and opens a lead in Basecamp.</p>
               <p class="stack">React 19 ∙ TypeScript ∙ PHP ∙ Buildium API ∙ Prerendering</p>
             </div>
             <p class="hood"><b>Under the hood:</b> every page is pre-rendered to HTML so it loads fast and indexes well. A small PHP API returns a cached Buildium listings feed with a static fallback; an image proxy converts photos to WebP; failed Basecamp posts queue and retry.</p>
@@ -109,29 +109,43 @@
 
         <!-- I2 -->
         <section class="station" id="i2" data-stop="i2" style="--line: var(--gold)" aria-labelledby="i2-h">
-          <div class="sign rise"><span class="bullet b-i">I2</span><h2 id="i2-h">GamersAtlas</h2><a class="visit" href="https://gamersatlas.com" target="_blank" rel="noopener">Visit site ↗</a></div>
-          <p class="meta rise" style="--i: 1"><b>Live</b><span>2026</span><span>Personal project</span><span>Sole developer, design through deploy</span></p>
+          <div class="sign rise"><span class="bullet b-i">I2</span><h2 id="i2-h">Nimbus Smoke, Vape &amp; CBD</h2><a class="visit" href="https://smokenimbus.com" target="_blank" rel="noopener">Visit site ↗</a></div>
+          <p class="meta rise" style="--i: 1"><b>Live</b><span>2026</span><span>Built in my current role</span><span>Designed and built solo</span></p>
+          <a class="shot rise" style="--i: 2" href="https://smokenimbus.com" target="_blank" rel="noopener"><img src="assets/img/nimbus.jpg" width="1920" height="1200" loading="lazy" decoding="async" alt="Nimbus home page: tabs for the Smyrna, Marietta and Mableton stores, the week's hours with today highlighted, and a line saying the Marietta store is open now" /></a>
+          <div class="body rise" style="--i: 3">
+            <div>
+              <p>Shoppers pick one of three stores to see what's on its shelf and whether it's open right now. Stock counts come from the register and refresh every 10 minutes.</p>
+              <p class="stack">HTML ∙ CSS ∙ JavaScript ∙ Node ∙ Lightspeed API</p>
+            </div>
+            <p class="hood"><b>Under the hood:</b> a Node server with no runtime dependencies. A scheduled job pulls stock from Lightspeed's point-of-sale API, so the browser never talks to it. Every deploy runs the tests, including an axe check against WCAG 2.2 AA and a security policy that allows no trackers. Forms email staff through Microsoft 365 and nothing is stored.</p>
+          </div>
+        </section>
+
+        <!-- I3 -->
+        <section class="station" id="i3" data-stop="i3" style="--line: var(--gold)" aria-labelledby="i3-h">
+          <div class="sign rise"><span class="bullet b-i">I3</span><h2 id="i3-h">GamersAtlas</h2><a class="visit" href="https://gamersatlas.com" target="_blank" rel="noopener">Visit site ↗</a></div>
+          <p class="meta rise" style="--i: 1"><b>Live</b><span>2026</span><span>Personal project</span><span>Designed and built solo</span></p>
           <a class="shot rise" style="--i: 2" href="https://gamersatlas.com" target="_blank" rel="noopener"><img src="assets/img/gamersatlas.jpg" width="1920" height="1200" loading="lazy" decoding="async" alt="GamersAtlas home page: 'Your games, your people.' around a shelf of games being played" /></a>
           <div class="body rise" style="--i: 3">
             <div>
-              <p>Goodreads for video games, with your friends in it. Shelve what you play, pull in achievements from Steam and Xbox, and find friends for co-op. Guides open at the part you're stuck on.</p>
+              <p>Goodreads for video games, with your friends in it. Shelve what you play, pull in achievements from Steam and Xbox, and find friends for co-op.</p>
               <p class="stack">React 19 ∙ Vite ∙ React Router ∙ CSS</p>
             </div>
             <p class="hood"><b>Under the hood:</b> Express 5 API on SQLite with full-text search and an admin queue for approving user-submitted guides. Shipped with Docker and Caddy. Private repo; I can walk through the code on a call.</p>
           </div>
         </section>
 
-        <!-- I3 -->
-        <section class="station" id="i3" data-stop="i3" style="--line: var(--gold)" aria-labelledby="i3-h">
-          <div class="sign rise"><span class="bullet b-i">I3</span><h2 id="i3-h">D&amp;D Combat Tracker</h2><a class="visit" href="https://tracker.davidrivera.me" target="_blank" rel="noopener">Visit site ↗</a></div>
-          <p class="meta rise" style="--i: 1"><b>Live</b><span>2026</span><span>Personal project</span><span>Sole developer</span></p>
+        <!-- I4 -->
+        <section class="station" id="i4" data-stop="i4" style="--line: var(--gold)" aria-labelledby="i4-h">
+          <div class="sign rise"><span class="bullet b-i">I4</span><h2 id="i4-h">D&amp;D Combat Tracker</h2><a class="visit" href="https://tracker.davidrivera.me" target="_blank" rel="noopener">Visit site ↗</a></div>
+          <p class="meta rise" style="--i: 1"><b>Live</b><span>2026</span><span>Personal project</span><span>Designed and built solo</span></p>
           <a class="shot rise" style="--i: 2" href="https://tracker.davidrivera.me" target="_blank" rel="noopener"><img src="assets/img/tracker.jpg" width="1920" height="1200" loading="lazy" decoding="async" alt="Combat Tracker DM screen: the initiative order with hit-point bars for three heroes and a goblin ambush, and the acting character's panel for damage, healing and conditions" /></a>
           <div class="body rise" style="--i: 3">
             <div>
               <p>A live combat tracker my own D&amp;D table plays with. The DM runs initiative, hit points and conditions from one screen; players see only what their characters would know, and every roll and hit reaches every open screen as it happens.</p>
               <p class="stack">Next.js 15 ∙ React 19 ∙ TypeScript</p>
             </div>
-            <p class="hood"><b>Under the hood:</b> a rules engine kept free of database calls, so more than 2,300 automated tests run against it. Postgres through Prisma with serializable transactions, an event log with undo, live updates over server-sent events, and D&amp;D Beyond character import.</p>
+            <p class="hood"><b>Under the hood:</b> a rules engine kept free of database calls so it's fast to test: more than 2,300 automated tests run against it. Postgres through Prisma with serializable transactions, an event log with undo, live updates over server-sent events, and D&amp;D Beyond character import.</p>
           </div>
         </section>
 
@@ -147,7 +161,7 @@
 <span class="ok">done:</span> report ready ∙ nothing written
 </pre>
           <div class="body rise" style="--i: 3">
-            <p>Command-line tools for River Nest Properties and Nimbus Smoke and Vape. They sync accounting, scheduling and point-of-sale APIs, audit timesheets against real hours, and calculate monthly commission and tips.</p>
+            <p>Command-line tools for River Nest Properties and Nimbus Smoke, Vape &amp; CBD. They sync accounting, scheduling and point-of-sale APIs, audit timesheets against real hours, and calculate monthly commission and tips.</p>
             <p class="hood">Private company code; I can walk through the architecture on a call.</p>
           </div>
         </section>
